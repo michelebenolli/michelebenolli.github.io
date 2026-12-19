@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mate! – scacchi 5×5 con le carte</title>
+<meta name="description" content="Mate!: scacchi su una scacchiera 5×5 in cui i pezzi entrano in gioco con le carte. Chess on a 5×5 board where pieces enter the game with cards.">
+<link rel="icon" href="icona.png">
+<style>
+  :root { --bg: #e7e9e2; --card: #ffffff; --ink: #262522; --muted: #5d625a; --green: #5f9b35; --line: #d5d8cf; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #262522; --card: #312f2b; --ink: #ecebe6; --muted: #a8a69f; --green: #8cc063; --line: #45423c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  nav { margin: 0 0 24px; color: var(--muted); }
+  a { color: var(--green); }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 24px 16px; margin-bottom: 24px; }
+  h1 { font-size: 1.6em; line-height: 1.2; margin: 0; }
+  h2 { font-size: 1.3em; margin: 16px 0 4px; }
+  .date { color: var(--muted); margin-top: 0; }
+  ul { padding-left: 22px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icona.png" alt="">
+    <h1>Mate!</h1>
+  </header>
+  <nav><a href="#it">Italiano</a> · <a href="#en">English</a></nav>
+
+  <section id="it" lang="it">
+    <p>Mate! è un gioco di scacchi su una scacchiera 5×5 in cui i pezzi entrano in gioco con le carte. Si gioca contro il computer, a due sullo stesso telefono, oppure online contro un altro giocatore.</p>
+    <ul>
+      <li><a href="privacy">Informativa sulla privacy</a></li>
+      <li><a href="cancella-account">Cancellare l’account del gioco online</a></li>
+      <li>Contatti: Michele Benolli, <a href="mailto:michele.benolli@gmail.com">michele.benolli@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <section id="en" lang="en">
+    <p>Mate! is a chess game on a 5×5 board where pieces enter the game with cards. Play against the computer, with two players on the same phone, or online against another player.</p>
+    <ul>
+      <li><a href="privacy#en">Privacy policy</a></li>
+      <li><a href="cancella-account#en">Delete your online account</a></li>
+      <li>Contact: Michele Benolli, <a href="mailto:michele.benolli@gmail.com">michele.benolli@gmail.com</a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
