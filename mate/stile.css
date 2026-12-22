@@ -1,0 +1,76 @@
+/* Mate!: la pagina «Il retro vivo · Il cielo» e le pagine di utilità (stile della versione 4) */
+@font-face{font-family:AlegreyaSans_800ExtraBold;font-display:block;src:url(comune/font/AlegreyaSans_800ExtraBold.woff2) format("woff2")}
+:root{background:#FFFAEE}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){background:#2C2821}}
+:root[data-theme=dark]{background:#2C2821}
+.retro{background:var(--surface)}
+.retro .tela{display:block;width:100%}
+.retro .titolo{font-size:clamp(30px,8.4cqi,46px);line-height:1.06;letter-spacing:-.005em}
+.retro .intro{font-size:18px;line-height:1.58}
+.retro .intro strong{font-weight:800}
+.retro .sorprendi h2{font-size:clamp(22px,5.8cqi,27px);line-height:1.12;margin-bottom:8px}
+.retro .sorprendi p{font-size:17px;line-height:1.58}
+.retro .quattro{display:flex;gap:8px;margin-top:14px}
+.retro .quattro img{width:38px;height:auto;border-radius:4px}
+.retro .apertura{display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 0 8px}
+.retro .apertura .testi{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:0 20px;width:100%}
+.retro .apertura .testi .intro,.retro .apertura .testi .sorprendi{text-align:left;align-self:stretch}
+.retro .apertura .eroe{width:100%;max-width:560px}
+.retro .apertura:not(.manifesto) .testi{display:contents}
+.retro .apertura:not(.manifesto) .titolo{order:1;padding:0 20px;text-align:center}
+.retro .apertura:not(.manifesto) .eroe{order:2}
+.retro .apertura:not(.manifesto) .cta-alto{order:3}
+.retro .apertura:not(.manifesto) .intro{order:4;padding:6px 20px 0;align-self:stretch}
+.retro .apertura:not(.manifesto) .sorprendi{order:5;margin:6px 20px 0;align-self:stretch}
+.retro .cta-alto{display:flex;justify-content:center}
+.retro .sorprendi{border-top:1px solid #E2D9C4;padding-top:20px;margin-top:6px}
+.retro.notte .sorprendi,.retro.notte .passi,.retro.notte .passo,.retro.notte .app{border-color:var(--line)!important}
+@media (prefers-color-scheme:dark){.retro:not(.giorno) .sorprendi,.retro:not(.giorno) .passi,.retro:not(.giorno) .passo,.retro:not(.giorno) .app{border-color:var(--line)!important}}
+.retro .passi{display:grid;margin:26px 18px 0;border-top:1px solid #E2D9C4}
+.retro .passo{display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 0;border-bottom:1px solid #E2D9C4}
+.retro .passo .fig{width:min(100%,340px)}
+.retro .cap{display:grid;grid-template-columns:34px auto;column-gap:12px;align-items:start}
+.retro .num{width:30px;height:30px;border-radius:8px;background:#4f8027;color:#fff;font:800 17px/30px "Alegreya Sans",sans-serif;text-align:center;margin-top:2px}
+.retro .cap h3{font-size:22px}.retro .cap p{color:var(--muted);font-size:16px}
+.retro .app{display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 18px 8px;margin:0 18px;border-bottom:1px solid #E2D9C4;text-align:center}
+.retro .app .scala{width:min(70%,260px)}
+.retro .app .gioca{font:800 clamp(20px,5.4cqi,26px)/1.22 "Alegreya",serif;margin-bottom:12px;text-wrap:balance}
+.retro .app-t{display:flex;flex-direction:column;align-items:center}
+.retro .manifesto{padding:0 18px 6px;text-align:center}
+.retro .manifesto .titolo{max-width:14em;margin:4px auto 0}
+.retro .due{display:grid;gap:22px;padding:14px 20px 0}
+.retro .due .sorprendi{margin-top:0}
+@container (min-width:900px){
+.retro .barra{padding:20px 40px}
+.retro .apertura:not(.manifesto){display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:48px;max-width:1240px;margin:0 auto;padding:0 40px 20px}
+.retro .apertura:not(.manifesto) .eroe{max-width:none;order:0}
+.retro .apertura:not(.manifesto) .testi{order:0}
+.retro .apertura:not(.manifesto) .testi{display:flex;align-items:flex-start;text-align:left;padding:0}
+.retro .apertura:not(.manifesto) .titolo,.retro .apertura:not(.manifesto) .intro,.retro .apertura:not(.manifesto) .sorprendi{padding:0;margin:0;text-align:left}
+.retro .apertura .cta-alto{justify-content:flex-start}
+.retro .manifesto{padding:0 40px 10px}
+.retro .manifesto .eroe{max-width:600px;margin:0 auto}
+.retro .manifesto .titolo{max-width:none;font-size:46px}
+.retro .manifesto .cta-alto{justify-content:center}
+.retro .due{grid-template-columns:1fr 1fr;gap:60px;max-width:1160px;margin:0 auto;padding:30px 40px 0}
+.retro .due .sorprendi{border-top:0;padding-top:0}
+.retro .passi{grid-template-columns:repeat(3,1fr);max-width:1160px;margin:34px auto 0;padding:0 0;border-bottom:1px solid #E2D9C4}
+.retro .passo{border-bottom:0;padding:26px 20px}
+.retro .passo+.passo{border-left:1px solid #E2D9C4}
+.retro .app{flex-direction:row;justify-content:center;gap:36px;max-width:1160px;margin:0 auto;padding:28px 40px;text-align:left}
+.retro .app .scala{width:240px}
+.retro .app-t{align-items:flex-start}
+}
+
+.v4 .chiara{background:var(--sqL)}.v4 .scura{background:var(--sqD)}
+.v4 .chiara b{color:var(--sqD)}.v4 .scura b{color:var(--sqL)}
+.v4 .intro{font-size:18px;line-height:1.55}
+.v4 .minitav{width:52px;height:52px;flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-radius:4px;overflow:hidden;box-shadow:0 2px 0 var(--edge);position:relative}
+.v4 .minitav i{display:block}
+.v4 .minitav .pz-img{position:absolute;width:12px;height:12px}
+.v4 .minitav .r1{left:21px;top:41px}.v4 .minitav .r2{left:21px;top:0}
+@container (min-width:900px){.v4 .barra{padding:20px 40px}}
+/* i testi legali restano parola per parola come prima: il titolo in grassetto di ogni paragrafo va a capo, come un titolo */
+.legale p>strong:first-child{display:block;font:800 20px/1.1 "Alegreya",Georgia,serif;font-variant-numeric:lining-nums;margin:2px 0 6px}
+.box.legale p>strong:first-child{margin-top:18px}
+ul.modi{list-style:none;padding:0}

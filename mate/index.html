@@ -1,55 +1,41 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mate! – scacchi 5×5 con le carte</title>
-<meta name="description" content="Mate!: scacchi su una scacchiera 5×5 in cui i pezzi entrano in gioco con le carte. Chess on a 5×5 board where pieces enter the game with cards.">
+<title>Mate! – scacchi e carte</title>
+<meta name="description" content="Scacchi su 5×5: i pezzi entrano in gioco con le carte. Contro l’AI o in due.">
 <link rel="icon" href="icona.png">
-<style>
-  :root { --bg: #e7e9e2; --card: #ffffff; --ink: #262522; --muted: #5d625a; --green: #5f9b35; --line: #d5d8cf; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #262522; --card: #312f2b; --ink: #ecebe6; --muted: #a8a69f; --green: #8cc063; --line: #45423c; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
-  header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
-  header img { width: 64px; height: 64px; border-radius: 14px; }
-  nav { margin: 0 0 24px; color: var(--muted); }
-  a { color: var(--green); }
-  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 24px 16px; margin-bottom: 24px; }
-  h1 { font-size: 1.6em; line-height: 1.2; margin: 0; }
-  h2 { font-size: 1.3em; margin: 16px 0 4px; }
-  .date { color: var(--muted); margin-top: 0; }
-  ul { padding-left: 22px; }
-</style>
+<link rel="stylesheet" href="comune/base.css">
+<link rel="stylesheet" href="stile.css">
 </head>
-<body>
-<main>
-  <header>
-    <img src="icona.png" alt="">
-    <h1>Mate!</h1>
-  </header>
-  <nav><a href="#it">Italiano</a> · <a href="#en">English</a></nav>
-
-  <section id="it" lang="it">
-    <p>Mate! è un gioco di scacchi su una scacchiera 5×5 in cui i pezzi entrano in gioco con le carte. Si gioca contro il computer, a due sullo stesso telefono, oppure online contro un altro giocatore.</p>
-    <ul>
-      <li><a href="privacy">Informativa sulla privacy</a></li>
-      <li><a href="cancella-account">Cancellare l’account del gioco online</a></li>
-      <li>Contatti: Michele Benolli, <a href="mailto:michele.benolli@gmail.com">michele.benolli@gmail.com</a></li>
-    </ul>
-  </section>
-
-  <section id="en" lang="en">
-    <p>Mate! is a chess game on a 5×5 board where pieces enter the game with cards. Play against the computer, with two players on the same phone, or online against another player.</p>
-    <ul>
-      <li><a href="privacy#en">Privacy policy</a></li>
-      <li><a href="cancella-account#en">Delete your online account</a></li>
-      <li>Contact: Michele Benolli, <a href="mailto:michele.benolli@gmail.com">michele.benolli@gmail.com</a></li>
-    </ul>
-  </section>
-</main>
+<body data-titolo="titolo">
+<div class="pg retro r2">
+<header class="barra"><a class="marchio" href="./" aria-label="Mate!"><img src="comune/svg/logo.svg" alt="Mate!" width="1248" height="388"></a><details class="lingue">
+<summary aria-label="Lingua" data-t-aria="lingua"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="lc">IT</span></summary>
+<div class="menu"><a href="?lang=it" lang="it" hreflang="it" data-lang="it" aria-current="true">Italiano</a><a href="?lang=en" lang="en" hreflang="en" data-lang="en">English</a><a href="?lang=es" lang="es" hreflang="es" data-lang="es">Español</a><a href="?lang=de" lang="de" hreflang="de" data-lang="de">Deutsch</a><a href="?lang=fr" lang="fr" hreflang="fr" data-lang="fr">Français</a></div>
+</details></header>
+<section class="apertura manifesto">
+<h1 class="titolo" data-t="box_t">Scacchi che si giocano con le carte.</h1>
+<div class="eroe"><canvas class="tela eroe" data-retro="eroe" data-stile="cielo" role="img" aria-label="La partita sulla scacchiera del retro della scatola: le carte fanno entrare i pezzi, la Torre dà scacco, l’Eliminazione la toglie e la Regina dà scacco matto."></canvas></div>
+<div class="cta-alto"><a class="badge" href="https://play.google.com/store/apps/details?id=net.benolli.mate"><img src="comune/img/badge/it.png" data-badge="1" alt="Disponibile su Google Play" data-t-alt="badge" width="646" height="250"></a></div>
+</section>
+<section class="due">
+<p class="intro" data-t="box_p">All’inizio sulla scacchiera 5×5 ci sono solo i due Re. Gli altri pezzi li giochi tu, una carta alla volta: scegli dove e quando farli entrare, poi gioca come negli scacchi. Vince chi dà <strong>scacco matto</strong>.</p>
+<div class="sorprendi"><h2 data-t="box_t2">Sorprendi il tuo avversario con le carte azione!</h2><p data-t="box_p2">Trasforma un pezzo, rimanda un avversario sulla sua prima riga, metti in salvo il tuo Re o togli di mezzo un pezzo avversario: giocata al momento giusto, una carta azione cambia la partita.</p><div class="quattro" aria-hidden="true"><img src="comune/svg/carte/tenui/promozione.svg" alt="" width="315" height="441"><img src="comune/svg/carte/tenui/ritorno.svg" alt="" width="315" height="441"><img src="comune/svg/carte/tenui/arrocco.svg" alt="" width="315" height="441"><img src="comune/svg/carte/tenui/eliminazione.svg" alt="" width="315" height="441"></div></div>
+</section>
+<section class="passi"><div class="passo"><div class="fig"><canvas class="tela passo1" data-retro="passo1" data-stile="cielo" aria-hidden="true"></canvas></div><div class="cap"><span class="num">1</span><div><h3 data-t="passo1">Gioca una carta</h3><p data-t="passo1p">Il pezzo entra sulla tua prima riga.</p></div></div></div><div class="passo"><div class="fig"><canvas class="tela passo2" data-retro="passo2" data-stile="cielo" aria-hidden="true"></canvas></div><div class="cap"><span class="num">2</span><div><h3 data-t="passo2">Muovi</h3><p data-t="passo2p">Come negli scacchi.</p></div></div></div><div class="passo"><div class="fig"><canvas class="tela passo3" data-retro="passo3" data-stile="cielo" aria-hidden="true"></canvas></div><div class="cap"><span class="num">3</span><div><h3 data-t="passo3">Scacco matto</h3><p data-t="passo3p">Il primo che lo dà vince la partita.</p></div></div></div></section>
+<section class="app"><div class="scala"><canvas class="tela scalini" data-retro="scalini" data-stile="mano" aria-hidden="true"></canvas></div><div class="app-t"><p class="gioca" data-t="gioca_app">Gioca contro il computer e supera i livelli, o contro un amico.</p><a class="badge" href="https://play.google.com/store/apps/details?id=net.benolli.mate"><img src="comune/img/badge/it.png" data-badge="1" alt="Disponibile su Google Play" data-t-alt="badge" width="646" height="250"></a></div></section>
+<footer class="piede">
+<nav><a href="./">Mate!</a><a href="privacy" data-t="n_privacy_breve">Privacy</a><a href="cancella-account" data-t="n_account">Cancellare l’account</a><a href="aiuto" data-t="n_aiuto">Aiuto e contatti</a></nav>
+<p>© 2026 Michele Benolli · <a href="mailto:michele.benolli@gmail.com">michele.benolli@gmail.com</a></p>
+<p class="gp" data-t="gp">Google Play e il logo di Google Play sono marchi di Google LLC.</p>
+</footer>
+</div>
+<script src="comune/js/testi.js"></script>
+<script src="comune/js/sito.js"></script>
+<script src="comune/js/scalata-motore.js"></script>
+<script src="comune/js/retro-dati.js"></script>
+<script src="comune/js/retro-vivo.js"></script>
 </body>
 </html>
